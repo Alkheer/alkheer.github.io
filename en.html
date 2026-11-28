@@ -355,9 +355,7 @@
 .gh-leader{max-width:270px;margin:0 auto 24px}
 .gh-card{background:#fff;border:1px solid #dbe5f5;border-radius:18px;padding:22px 16px;text-align:center;box-shadow:0 8px 24px rgba(19,70,168,.08);transition:transform .2s ease,box-shadow .2s ease}
 .gh-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(19,70,168,.13)}
-.gh-ph{width:100%;max-width:190px;aspect-ratio:1/1;height:auto;border-radius:14px;margin:0 auto 16px;object-fit:cover;object-position:center;background:#f4f7fd;display:block;border:2px solid #d4af37;padding:3px}
-.gh-ph[src*="gaith-najeeb"],
-.gh-ph[src*="ahmed-mursi"]{width:100%;max-width:160px;height:160px;margin-left:auto;margin-right:auto;object-fit:cover}
+.gh-ph{display:block;width:190px;height:190px;max-width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 20%;margin:0 auto 16px;border-radius:14px;background:#f4f7fd;border:2px solid #d4af37;padding:3px;box-sizing:border-box}
 .gh-card h3{margin:0 0 4px;font-size:18px;color:#0b2e6b;font-weight:800}
 .gh-card .gh-en{color:#7a8aa5;font-size:13px;direction:ltr;margin-bottom:9px}
 .gh-card .gh-role{display:inline-block;background:#eaf1ff;color:#1346a8;border-radius:20px;padding:5px 14px;font-size:13px}
@@ -404,8 +402,8 @@
 <script>
 var TEAM = [
   {name:"Ahmed Hasab Elrasoul", role:"General Manager", photo:"images/ahmed-hasab.jpg", wa:"8618676561563", phone:"+86 186 7656 1563"},
-  {name:"Gaith Najeeb", role:"Chief Executive Officer", photo:"images/gaith-najeeb-optimized.jpg", wa:"8618257840414", phone:"+86 182 5784 0414"},
-  {name:"Ahmed Mursi Awad", role:"Assistant Manager", photo:"images/ahmed-mursi.jpg", wa:"8615011911624", phone:"+86 150 1191 1624"},
+  {name:"Gaith Najeeb", role:"Chief Executive Officer", photo:"images/gaith-najeeb-profile.jpg", wa:"8618257840414", phone:"+86 182 5784 0414"},
+  {name:"Ahmed Mursi Awad", role:"Assistant Manager", photo:"images/ahmed-mursi-profile.jpg", wa:"8615011911624", phone:"+86 150 1191 1624"},
   {name:"Awad Mohamed", role:"Finance Manager", photo:"images/awad-mohamed.jpg", tel:"008618957949622", phone:"+86 189 5794 9622"},
   {name:"Mohamed Bsama", role:"Sales Manager", photo:"images/mohamed-bsama.jpg", wa:"8613588677285", phone:"+86 135 8867 7285"}
 ];
@@ -427,7 +425,7 @@ var VIDEOS = [
   function e(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function teamCard(p){
     var l=p.wa?"https://wa.me/"+e(p.wa):"tel:"+e(p.tel);
-    return '<div class="gh-card"><img class="gh-ph" src="'+e(p.photo)+'" alt="'+e(p.name)+'" loading="lazy"><h3>'+e(p.name)+'</h3><span class="gh-role">'+e(p.role)+'</span><div class="gh-ct"><a href="'+l+'" target="_blank" rel="noopener">'+e(p.phone)+'</a></div></div>';
+    return '<div class="gh-card"><img class="gh-ph" src="'+e(p.photo)+'?v=20261129" alt="'+e(p.name)+'" loading="lazy"><h3>'+e(p.name)+'</h3><span class="gh-role">'+e(p.role)+'</span><div class="gh-ct"><a href="'+l+'" target="_blank" rel="noopener">'+e(p.phone)+'</a></div></div>';
   }
   var leader=TEAM[0],others=TEAM.slice(1);
   document.getElementById("gh-team-leader").innerHTML=leader?teamCard(leader):"";
