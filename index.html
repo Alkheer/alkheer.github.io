@@ -60,7 +60,7 @@
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex justify-between items-center h-20 gap-4">
       <a href="#top" class="flex items-center gap-3 min-w-0">
-        <img data-logo alt="G&amp;H" class="h-11 w-auto shrink-0">
+        <img data-logo alt="G&amp;H" class="h-9 md:h-10 max-w-[76px] w-auto object-contain shrink-0">
         <div class="min-w-0">
           <span class="block font-bold text-base sm:text-lg leading-tight text-white truncate">فوشان G&amp;H للاستيراد والتصدير</span>
           <span class="block text-[10px] sm:text-xs text-sky-300 font-medium truncate" style="direction:ltr;text-align:right">Foshan Yanxing Import &amp; Export Co., Ltd.</span>
@@ -97,8 +97,11 @@
 
 <!-- Hero -->
 <section id="top" class="hero-bg text-white py-20 md:py-28 relative overflow-hidden">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-    <img data-logo alt="G&amp;H" class="mx-auto h-24 md:h-28 w-auto mb-6 drop-shadow-2xl">
+  <video class="hero-video" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="posters/v06.jpg" aria-hidden="true">
+    <source src="v06.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 hero-content text-right">
     <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sky-400/10 border border-sky-300/30 text-sky-200 text-sm font-medium mb-6">
       <svg class="ic"><use href="#i-globe"/></svg>
       <span>شريكك التجاري الموثوق من قلب الصين إلى العالم</span>
@@ -324,93 +327,100 @@
   ارفع مجلد images/ ومجلد posters/ وملفات الفيديو v01.mp4 إلى v12.mp4
   إلى جذر المستودع (repo) في GitHub، مع الحفاظ على أسماء الملفات كما هي.
 ============================================================ -->
+
 <style>
-.gh-sec{padding:60px 5%;direction:rtl;font-family:inherit}
-.gh-sec h2{margin:0 0 6px;font-size:clamp(22px,4vw,34px);color:#0b2e6b;text-align:center}
-.gh-sec .gh-sub{text-align:center;color:#5b6b85;margin:0 0 32px}
-.gh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:1100px;margin:0 auto}
-.gh-leader{max-width:260px;margin:0 auto 24px}
-.gh-card{background:#fff;border:1px solid #dbe5f5;border-radius:16px;padding:22px 16px;text-align:center;box-shadow:0 4px 14px rgba(19,70,168,.07)}
-.gh-ph{width:100%;max-width:220px;aspect-ratio:1/1;height:auto;border-radius:12px;margin:0 auto 16px;object-fit:contain;object-position:center;background:#f4f7fd;display:block;border:2px solid #d4af37;padding:4px}
-.gh-card h3{margin:0 0 4px;font-size:18px;color:#0b2e6b}
-.gh-card .gh-en{color:#7a8aa5;font-size:13px;direction:ltr;margin-bottom:8px}
-.gh-card .gh-role{display:inline-block;background:#eaf1ff;color:#1346a8;border-radius:20px;padding:4px 14px;font-size:14px}
+.gh-sec{padding:64px 5%;font-family:inherit}
+.gh-sec h2{margin:0 0 8px;font-size:clamp(24px,3.5vw,36px);color:#0b2e6b;text-align:center;font-weight:800}
+.gh-sec .gh-sub{text-align:center;color:#64748b;margin:0 0 34px}
+.gh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:20px;max-width:1120px;margin:0 auto}
+.gh-leader{max-width:270px;margin:0 auto 24px}
+.gh-card{background:#fff;border:1px solid #dbe5f5;border-radius:18px;padding:22px 16px;text-align:center;box-shadow:0 8px 24px rgba(19,70,168,.08);transition:transform .2s ease,box-shadow .2s ease}
+.gh-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(19,70,168,.13)}
+.gh-ph{width:100%;max-width:190px;aspect-ratio:1/1;height:auto;border-radius:14px;margin:0 auto 16px;object-fit:cover;object-position:center;background:#f4f7fd;display:block;border:2px solid #d4af37;padding:3px}
+.gh-card h3{margin:0 0 4px;font-size:18px;color:#0b2e6b;font-weight:800}
+.gh-card .gh-en{color:#7a8aa5;font-size:13px;direction:ltr;margin-bottom:9px}
+.gh-card .gh-role{display:inline-block;background:#eaf1ff;color:#1346a8;border-radius:20px;padding:5px 14px;font-size:13px}
 .gh-card .gh-ct{margin-top:10px;font-size:13px;direction:ltr}
 .gh-card .gh-ct a{color:#1346a8;text-decoration:none}
-.gh-tabs{display:flex;gap:8px;justify-content:center;margin-bottom:22px;flex-wrap:wrap}
-.gh-tabs button{border:1px solid #1346a8;background:#fff;color:#1346a8;border-radius:20px;padding:7px 18px;cursor:pointer;font:inherit}
+.gh-tabs{display:flex;gap:8px;justify-content:center;margin-bottom:24px;flex-wrap:wrap}
+.gh-tabs button{border:1px solid #1346a8;background:#fff;color:#1346a8;border-radius:22px;padding:8px 18px;cursor:pointer;font:inherit;font-size:14px}
 .gh-tabs button.on{background:#1346a8;color:#fff}
 #gh-videos{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
-.gh-vid{background:#fff;border:1px solid #dbe5f5;border-radius:16px;overflow:hidden;box-shadow:0 4px 14px rgba(19,70,168,.07)}
+.gh-vid{background:#fff;border:1px solid #dbe5f5;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(19,70,168,.08)}
 .gh-vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#0b1630}
-.gh-vid .gh-in{padding:10px 12px}
-.gh-vid h3{margin:0 0 3px;font-size:15px;color:#0b2e6b}
-.gh-vid small{color:#5b6b85}
+.gh-vid .gh-in{padding:12px 14px}
+.gh-vid h3{margin:0 0 4px;font-size:15px;color:#0b2e6b;font-weight:700}
+.gh-vid small{color:#64748b}
+.hero-bg{min-height:min(760px,calc(100vh - 80px));display:flex;align-items:center}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(5,17,31,.78) 0%,rgba(5,17,31,.55) 58%,rgba(5,17,31,.34) 100%)}
+.hero-content{position:relative;z-index:2;width:100%}
+@media(max-width:640px){.hero-bg{min-height:680px}.hero-overlay{background:rgba(5,17,31,.62)}.gh-sec{padding:48px 4%}}
+@media(prefers-reduced-motion:reduce){.hero-video{display:none}}
 </style>
 
+<!-- فريق العمل -->
 <section class="gh-sec" id="team">
   <h2>فريق العمل</h2>
-  <p class="gh-sub">Our Team</p>
+  <p class="gh-sub">تعرف على فريق شركة G&amp;H</p>
   <div class="gh-grid gh-leader" id="gh-team-leader"></div>
   <div class="gh-grid" id="gh-team-others"></div>
 </section>
 
+<!-- فيديوهات الشركة -->
 <section class="gh-sec" id="videos" style="background:#f4f7fd">
-  <h2>زيارات معارض ومصانع ومشاريع منفذة ومنتجاتنا</h2>
-  <p class="gh-sub">Visits, Projects &amp; Products</p>
+  <h2>زيارات المعارض والمصانع والمشاريع ومنتجاتنا</h2>
+  <p class="gh-sub">شاهد جانباً من أعمالنا وأنشطة التوريد</p>
   <div class="gh-tabs" id="gh-tabs">
     <button class="on" data-f="all">الكل</button>
-    <button data-f="visit">زيارات معارض ومصانع</button>
-    <button data-f="project">مشاريع منفذة</button>
-    <button data-f="product">منتجاتنا</button>
+    <button data-f="visit">زيارات المعارض والمصانع</button>
+    <button data-f="project">المشاريع</button>
+    <button data-f="product">المنتجات</button>
   </div>
   <div class="gh-grid" id="gh-videos"></div>
 </section>
 
 <script>
-/* ============ عدّل هنا فقط ============ */
 var TEAM = [
-  {name:"أحمد حسب الرسول", en:"Ahmed Hasab Elrasoul", role:"المدير العام", photo:"images/ahmed-hasab.jpg", wa:"8618676561563", phone:"+86 186 7656 1563"},
-  {name:"غيث نجيب", en:"Gaith Najeeb", role:"الرئيس التنفيذي", photo:"images/gaith-najeeb.jpg", wa:"8618257840414", phone:"+86 182 5784 0414"},
-  {name:"أحمد مرسي عوض", en:"Ahmed Mursi Awad", role:"مساعد المدير", photo:"images/ahmed-mursi.jpg", wa:"8615011911624", phone:"+86 150 1191 1624"},
-  {name:"عوض محمد", en:"Awad Mohamed", role:"المدير المالي", photo:"images/awad-mohamed.jpg", tel:"008618957949622", phone:"+86 189 5794 9622"},
-  {name:"محمد بسامة", en:"Mohamed Bsama", role:"مدير المبيعات", photo:"images/mohamed-bsama.jpg", wa:"8613588677285", phone:"+86 135 8867 7285"}
+  {name:"أحمد حسب الرسول",role:"المدير العام",photo:"images/ahmed-hasab.jpg",wa:"8618676561563",phone:"+86 186 7656 1563"},
+  {name:"غيث نجيب",role:"الرئيس التنفيذي",photo:"images/gaith-najeeb.jpg",wa:"8618257840414",phone:"+86 182 5784 0414"},
+  {name:"أحمد مرسي عوض",role:"مساعد المدير",photo:"images/ahmed-mursi.jpg",wa:"8615011911624",phone:"+86 150 1191 1624"},
+  {name:"عوض محمد",role:"المدير المالي",photo:"images/awad-mohamed.jpg",tel:"008618957949622",phone:"+86 189 5794 9622"},
+  {name:"محمد بسامة",role:"مدير المبيعات",photo:"images/mohamed-bsama.jpg",wa:"8613588677285",phone:"+86 135 8867 7285"}
 ];
-/* type: visit = زيارة/معرض ، project = مشروع/شحن ، product = منتج */
 var VIDEOS = [
-  {title:"سوفا قابلة للضغط", type:"product", desc:"Compress Sofa", id:"v01"},
-  {title:"توقيع شراكة استراتيجية", type:"project", desc:"اجتماع في المكتب", id:"v02"},
-  {title:"زيارة معرض في فوشان", type:"visit", desc:"زيارة مشترين", id:"v03"},
-  {title:"معرض كانتون 2026", type:"visit", desc:"المرحلة 3", id:"v04"},
-  {title:"زيارة مصنع ماكينات التعبئة", type:"visit", desc:"زجاجات وبلاستيك", id:"v05"},
-  {title:"مكتب الشركة", type:"visit", desc:"G&H فوشان", id:"v06"},
-  {title:"تحميل حاوية", type:"project", desc:"شحن إلى العميل", id:"v07"},
-  {title:"أدوات صحية فاخرة", type:"product", desc:"Sanitary Ware", id:"v08"},
-  {title:"نوافذ عازلة للصوت", type:"product", desc:"Soundproof Windows", id:"v09"},
-  {title:"من الطلب إلى التنفيذ", type:"project", desc:"تصميم وتجهيز الطلب", id:"v10"},
-  {title:"معدات حدائق", type:"product", desc:"Zero-turn Mower", id:"v11"},
-  {title:"أبواب خشبية", type:"product", desc:"Wooden Door", id:"v12"}
+  {title:"كنبة قابلة للضغط",type:"product",desc:"منتج أثاث",id:"v01"},
+  {title:"توقيع شراكة استراتيجية",type:"project",desc:"اجتماع عمل",id:"v02"},
+  {title:"زيارة معرض في فوشان",type:"visit",desc:"زيارة مشترين",id:"v03"},
+  {title:"معرض كانتون 2026",type:"visit",desc:"المرحلة الثالثة",id:"v04"},
+  {title:"زيارة مصنع ماكينات التعبئة",type:"visit",desc:"الزجاجات والبلاستيك",id:"v05"},
+  {title:"مكتب الشركة",type:"visit",desc:"G&H فوشان",id:"v06"},
+  {title:"تحميل حاوية",type:"project",desc:"شحن إلى العميل",id:"v07"},
+  {title:"أدوات صحية فاخرة",type:"product",desc:"أدوات صحية",id:"v08"},
+  {title:"نوافذ عازلة للصوت",type:"product",desc:"نوافذ",id:"v09"},
+  {title:"من الطلب إلى التسليم",type:"project",desc:"تجهيز الطلب",id:"v10"},
+  {title:"معدات الحدائق",type:"product",desc:"جزازة عشب",id:"v11"},
+  {title:"أبواب خشبية",type:"product",desc:"منتجات الأبواب",id:"v12"}
 ];
-/* ====================================== */
 (function(){
   function e(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function teamCard(p){
     var l=p.wa?"https://wa.me/"+e(p.wa):"tel:"+e(p.tel);
-    return '<div class="gh-card"><img class="gh-ph" src="'+e(p.photo)+'" alt="'+e(p.en)+'" loading="lazy"><h3>'+e(p.name)+'</h3><div class="gh-en">'+e(p.en)+'</div><span class="gh-role">'+e(p.role)+'</span><div class="gh-ct"><a href="'+l+'" target="_blank" rel="noopener">'+e(p.phone)+'</a></div></div>';
+    return '<div class="gh-card"><img class="gh-ph" src="'+e(p.photo)+'" alt="'+e(p.name)+'" loading="lazy"><h3>'+e(p.name)+'</h3><div class="gh-en">'+e(p.role)+'</div><span class="gh-role">'+e(p.role)+'</span><div class="gh-ct"><a href="'+l+'" target="_blank" rel="noopener">'+e(p.phone)+'</a></div></div>';
   }
-  var generalManager=TEAM.find(function(p){return p.role==="المدير العام";});
-  var otherTeam=TEAM.filter(function(p){return p.role!=="المدير العام";});
-  document.getElementById("gh-team-leader").innerHTML=generalManager?teamCard(generalManager):"";
-  document.getElementById("gh-team-others").innerHTML=otherTeam.map(teamCard).join("");
-  var T={visit:"زيارة",project:"مشروع",product:"منتج"},v=document.getElementById("gh-videos");
+  var leader=TEAM[0],others=TEAM.slice(1);
+  document.getElementById("gh-team-leader").innerHTML=leader?teamCard(leader):"";
+  document.getElementById("gh-team-others").innerHTML=others.map(teamCard).join("");
+  var labels={visit:"زيارة",project:"مشروع",product:"منتج"},v=document.getElementById("gh-videos");
   function draw(f){v.innerHTML=VIDEOS.filter(function(x){return f==="all"||x.type===f}).map(function(x){
-    return '<div class="gh-vid"><video controls preload="none" playsinline poster="posters/'+e(x.id)+'.jpg" src="'+e(x.id)+'.mp4"></video><div class="gh-in"><h3>'+e(x.title)+'</h3><small>'+T[x.type]+(x.desc?" · "+e(x.desc):"")+'</small></div></div>'}).join("")}
+    return '<article class="gh-vid"><video controls preload="none" playsinline poster="posters/'+e(x.id)+'.jpg"><source src="'+e(x.id)+'.mp4" type="video/mp4"></video><div class="gh-in"><h3>'+e(x.title)+'</h3><small>'+labels[x.type]+' · '+e(x.desc)+'</small></div></article>'
+  }).join("")}
   draw("all");
-  document.getElementById("gh-tabs").onclick=function(ev){var b=ev.target.closest("button");if(!b)return;[].forEach.call(this.children,function(c){c.classList.remove("on")});b.classList.add("on");draw(b.dataset.f)};
+  document.getElementById("gh-tabs").addEventListener("click",function(ev){var b=ev.target.closest("button");if(!b)return;Array.prototype.forEach.call(this.children,function(c){c.classList.remove("on")});b.classList.add("on");draw(b.dataset.f)});
 })();
 </script>
 
-  <section id="contact" class="py-20 bg-white">
+<section id="contact" class="py-20 bg-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="text-center mb-16">
       <h2 class="text-blue-600 font-bold text-sm uppercase mb-2">تواصل معنا</h2>
